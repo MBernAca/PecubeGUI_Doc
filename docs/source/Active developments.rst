@@ -54,7 +54,7 @@ Pecube
 |
 | **Scheduled release:** Early 2027
 
-*IGM-Pecube coupling*
+*Pecube version 5*
 ---------------------
 
 ============================================
